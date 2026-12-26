@@ -173,8 +173,8 @@ public class LoginActivity extends Activity{
         //Need to update date every time whenever shared updated system
         //Format: DDMMYYYY
         //*********************************************************************
-        //SystemUpdateDT = "15082026";
-        SystemUpdateDT = "16102026";
+        //SystemUpdateDT = "16102026";
+        SystemUpdateDT = "25122026";
         lblSystemDate.setText("Version:1.0, Built on: " + SystemUpdateDT + "(" + Global.Organization + ")");
 
         //Check for Internet connectivity

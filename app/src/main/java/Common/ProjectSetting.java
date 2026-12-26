@@ -7,7 +7,8 @@ public class ProjectSetting {
     //public static String ProjectName    = "mnhlisting";
     public static String Namespace      = "http://203.190.254.42/";
 
-    public static String ServerURL      = "https://103.174.189.131/";
+//    public static String ServerURL      = "https://103.174.189.131/";
+    public static String ServerURL      = "https://103.159.73.235/";
 
     // ---------------------------------------------------------------------------------------------
     //public static String ProjectName    = "ibdsurveillance";
